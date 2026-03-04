@@ -1,0 +1,38 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+@font-face {
+  font-family: "Medium";
+  src: url("./assets/fonts/Montserrat/static/Montserrat-Medium.ttf");
+}
+@font-face {
+  font-family: "Regular";
+  src: url("./assets/fonts/Montserrat/static/Montserrat-Regular.ttf");
+}
+@font-face {
+  font-family: "Bolder";
+  src: url("./assets/fonts/Montserrat/static/Montserrat-ExtraBold.ttf");
+}
+@font-face {
+  font-family: "Italic";
+  src: url("./assets/fonts/Montserrat/static/Montserrat-BoldItalic.ttf");
+}
+@font-face {
+  font-family: "Black";
+  src: url("/fonts/Cera-Pro-Black.otf");
+}
+@font-face {
+  font-family: "Bold";
+  src: url("/fonts/Cera-Pro-Bold.otf");
+}
+

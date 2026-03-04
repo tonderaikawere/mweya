@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://mweya.vercel.app/</loc>
+  </url>
+  <url>
+    <loc>https://mweya.vercel.app/about</loc>
+  </url>
+  <url>
+    <loc>https://mweya.vercel.app/services</loc>
+  </url>
+  <url>
+    <loc>https://mweya.vercel.app/projects</loc>
+  </url>
+  <url>
+    <loc>https://mweya.vercel.app/news</loc>
+  </url>
+  <url>
+    <loc>https://mweya.vercel.app/contact</loc>
+  </url>
+</urlset>
